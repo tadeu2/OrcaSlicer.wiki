@@ -1,8 +1,8 @@
 # Laminador OrcaSlicer - Wiki en castellano
 
-# OrcaSlicer
-
 **OrcaSlicer** es un software de código abierto de laminado 3D, para impresoras FDM.
+
+![Discord](https://private-user-images.githubusercontent.com/103989404/258556382-b97d5ffc-072d-4d0a-bbda-e67ef373876f.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE3MjcyMzYsIm5iZiI6MTcyMTcyNjkzNiwicGF0aCI6Ii8xMDM5ODk0MDQvMjU4NTU2MzgyLWI5N2Q1ZmZjLTA3MmQtNGQwYS1iYmRhLWU2N2VmMzczODc2Zi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNzIzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDcyM1QwOTI4NTZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05NThjNmJlNjFhMzU2NGY0ZjVhOTI0MDczYTI5Y2EwM2ZjNzdhMDZlMjdiNWNiY2M1Mjg5MmRkOTFmZTY0ODI1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.x1VTwgJHIjYfxlmyiQHPiaokk8zzIoEnEwYgRZFhu3g)Accede a la comunidad: [OrcaSlicer Official Discord Server](https://discord.gg/P4VE9UY9gJ)
 
 ## Origen
 OrcaSlicer es un fork de Bambu Studio, que a su vez es un fork de PrusaSlicer de Prusa Research, originario de Slic3r de Alessandro Ranellucci y la comunidad RepRap.
