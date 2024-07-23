@@ -52,7 +52,7 @@ Una vez que estés satisfecho con la posición y la escala del modelo y hayas co
 5. **Previsualizar y Exportar el G-code**: 
 Después de laminar, puedes previsualizar el resultado en la vista de previsualización. Esta vista te permite inspeccionar las capas y asegurarte de que todo esté correcto antes de imprimir. Si estás satisfecho con el resultado, puedes exportar el G-code a tu impresora 3D haciendo clic en el botón "Exportar G-code" en la barra de herramientas superior. Guarda el archivo en una tarjeta SD o envíalo directamente a tu impresora si está conectada a la red.
 
-### Consejos Adicionales
+## Consejos Adicionales
 * **Actualizar Software:** Mantén OrcaSlicer actualizado para aprovechar las últimas mejoras y correcciones de errores.
 * **Revisar Configuraciones Predefinidas**: Revisa las configuraciones predefinidas para diferentes filamentos y ajusta según sea necesario para tus proyectos específicos.
 * **Pruebas de Impresión:** Realiza pruebas de impresión con pequeños modelos para asegurarte de que todos los parámetros estén correctamente configurados antes de realizar impresiones grandes o detalladas.
