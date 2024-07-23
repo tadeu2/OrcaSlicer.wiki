@@ -16,7 +16,7 @@ OrcaSlicer empezó a ser desarrollado por @SoftFever, pero actualmente contribuy
 - **Soporte de Conversión de Polyholes**: OrcaSlicer tiene soporte para la conversión de Polyholes.
 - **Soporte de Klipper**: OrcaSlicer es compatible con Klipper, un firmware para impresoras 3D.
 - **Controles más Granulares**: OrcaSlicer ofrece controles más granulares para ajustar las impresiones.
-- **Interfaz Moderna y Fácil de Entender**: OrcaSlicer tiene una interfaz bien organizada e intuitiva que es fácil de navegar, incluso para principiantes[^4^][3].
+- **Interfaz Moderna y Fácil de Entender**: OrcaSlicer tiene una interfaz bien organizada e intuitiva que es fácil de navegar, incluso para principiantes.
 - **Perfiles de Impresora Pre-hechos**: OrcaSlicer viene con perfiles de impresora pre-hechos para la mayoría de las impresoras 3D modernas.
 - **Soporte de Marlin y OctoPrint**: OrcaSlicer es compatible con Marlin y OctoPrint, dos firmwares populares para impresoras 3D.
 - **Herramientas de Calibración Integradas**: OrcaSlicer incluye herramientas de calibración integradas para facilitar la configuración de la impresora.
