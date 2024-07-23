@@ -1,6 +1,6 @@
-# Barra Lateral
+# Orcaslicer wiki
 
-## Sección 1
+## Principal
 
 - Tema 1
 - Tema 2
