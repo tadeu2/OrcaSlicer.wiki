@@ -1,6 +1,6 @@
 # Descripción de los menús de la interfaz
 
-Archivo
+## Archivo
 * **Nuevo Proyecto**
 * **Abrir Proyecto**
 * **Proyectos Recientes**
