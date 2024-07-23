@@ -10,16 +10,16 @@ OrcaSlicer es un fork de Bambu Studio, que a su vez es un fork de PrusaSlicer de
 OrcaSlicer empezó a ser desarrollado por @SoftFever, pero actualmente contribuyen programadores y traductores de todo el planeta.
 
 ## Funciones Principales
-- **Auto calibraciones**: OrcaSlicer ofrece auto calibraciones para todas las impresoras[^1^][1][^2^][4][^3^][5].
-- **Modo Sandwich (interior-exterior-interior)**: Este es una versión mejorada del modo de perímetros externos primero[^1^][1][^2^][4][^3^][5].
-- **Pared Precisa**: Esta característica permite un control más preciso de las paredes de la impresión[^1^][1][^2^][4][^3^][5].
-- **Soporte de Conversión de Polyholes**: OrcaSlicer tiene soporte para la conversión de Polyholes[^1^][1][^2^][4][^3^][5].
-- **Soporte de Klipper**: OrcaSlicer es compatible con Klipper, un firmware para impresoras 3D[^1^][1][^2^][4][^3^][5].
-- **Controles más Granulares**: OrcaSlicer ofrece controles más granulares para ajustar las impresiones[^3^][5].
+- **Auto calibraciones**: OrcaSlicer ofrece auto calibraciones para todas las impresoras.
+- **Modo Sandwich (interior-exterior-interior)**: Este es una versión mejorada del modo de perímetros externos primero.
+- **Pared Precisa**: Esta característica permite un control más preciso de las paredes de la impresión.
+- **Soporte de Conversión de Polyholes**: OrcaSlicer tiene soporte para la conversión de Polyholes.
+- **Soporte de Klipper**: OrcaSlicer es compatible con Klipper, un firmware para impresoras 3D.
+- **Controles más Granulares**: OrcaSlicer ofrece controles más granulares para ajustar las impresiones.
 - **Interfaz Moderna y Fácil de Entender**: OrcaSlicer tiene una interfaz bien organizada e intuitiva que es fácil de navegar, incluso para principiantes[^4^][3].
-- **Perfiles de Impresora Pre-hechos**: OrcaSlicer viene con perfiles de impresora pre-hechos para la mayoría de las impresoras 3D modernas[^4^][3].
-- **Soporte de Marlin y OctoPrint**: OrcaSlicer es compatible con Marlin y OctoPrint, dos firmwares populares para impresoras 3D[^4^][3].
-- **Herramientas de Calibración Integradas**: OrcaSlicer incluye herramientas de calibración integradas para facilitar la configuración de la impresora[^4^][3].
+- **Perfiles de Impresora Pre-hechos**: OrcaSlicer viene con perfiles de impresora pre-hechos para la mayoría de las impresoras 3D modernas.
+- **Soporte de Marlin y OctoPrint**: OrcaSlicer es compatible con Marlin y OctoPrint, dos firmwares populares para impresoras 3D.
+- **Herramientas de Calibración Integradas**: OrcaSlicer incluye herramientas de calibración integradas para facilitar la configuración de la impresora.
 ## Compatibilidad
 OrcaSlicer está disponible como descarga gratuita para Windows, Mac y Linux.
 
