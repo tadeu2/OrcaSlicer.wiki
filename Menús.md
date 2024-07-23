@@ -4,4 +4,19 @@
 * **Nuevo Proyecto**
 * **Abrir Proyecto**
 * **Proyectos Recientes**
-* **Guardar Proyecto**
+* **Importar**
+  * **Importar 3MF/STL/STEP/SVG/OBJ/AMF...**
+  * **Importar arhivo ZIP...**
+  * **Importar configuraciones...**
+
+* **Exportar**
+  * **Exportar todos los objetos como un único STL**
+  * **Exportar todos los objetos como varios STL**
+  * **Importar configuraciones...**
+  * **Exportar 3MF genérico**
+  * **Exportar archivo de laminado de bandeja de impresión**
+  * **Exportar todos los archivos de laminado de bandeja**
+  * **Exportar G-Code**
+  * **Exportar todos los archivos de laminado de bandeja**
+
+* **Salir del programa**
