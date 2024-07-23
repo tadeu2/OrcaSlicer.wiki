@@ -1,5 +1,3 @@
-# Guía de Primeros Pasos con OrcaSlicer
-
 ## Descarga e Instalación
 
 1. Ve a la página de lanzamientos o test de OrcaSlicer en GitHub.
