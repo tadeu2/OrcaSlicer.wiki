@@ -4,6 +4,9 @@
 * **Nuevo Proyecto**
 * **Abrir Proyecto**
 * **Proyectos Recientes**
+
+***
+
 * **Importar**
   * **Importar 3MF/STL/STEP/SVG/OBJ/AMF...**
   * **Importar arhivo ZIP...**
@@ -20,3 +23,41 @@
   * **Exportar todos los archivos de laminado de bandeja**
 
 * **Salir del programa**
+
+***
+
+## Opciones
+
+* **Editar**
+  * **Deshacer**
+  * **Rehacer**
+
+***
+
+  * **Cortar**
+  * **Copiar**
+  * **Pegar**
+  * **Eliminar selección**
+
+***
+
+  * **Clon seleccionado**
+
+***
+
+  * **Seleccionar todo**
+  * **Deseleccionar todo**
+
+***
+
+* **Vista**
+
+  * **Vista por defecto**
+  * **Superior**
+  * **Inferior**
+  * **Frontal**
+  * **Izquierda**
+  * **Derecha**
+  * **Frontal**
+* **Preferencias**
+* **Ayuda**
