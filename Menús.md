@@ -59,5 +59,5 @@
   * **Izquierda**
   * **Derecha**
   * **Frontal**
-* **Preferencias**
+* **[Prefencias](https://github.com/tadeu2/OrcaSlicer/wiki/Configuraci%C3%B3n#preferencias)**
 * **Ayuda**
