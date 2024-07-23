@@ -45,4 +45,23 @@ Con estos ajustes podremos cargar este tipo de archivos desde páginas de modelo
 - **Asociar archivos .stl a OrcaSlicer**: Asocia archivos con extensión .stl a OrcaSlicer.
 - **Asociar archivos .step/.stp a OrcaSlicer**: Asocia archivos con extensión .step/.stp a OrcaSlicer.
 
-Estas configuraciones permiten personalizar la experiencia de uso de OrcaSlicer según las preferencias y necesidades del usuario, facilitando el proceso de impresión 3D.
+## Proyecto
+
+- **Proyectos recientes máximos**: Configura el número máximo de proyectos recientes que se mostrarán. Ejemplo: 18.
+- **Limpiar mi elección de proyectos no guardados**: Botón para vaciar la lista de proyectos recientes.
+- **No avisar cuando cargue archivos 3MF con G-Codes modificados**: Opción para desactivar las advertencias al cargar archivos 3MF que contienen G-Code modificado.
+- **Copia de seguridad automática**: Activa la copia de seguridad automática de los proyectos. Se puede configurar la frecuencia en segundos. Ejemplo: cada 10 segundos.
+
+## Descargas
+
+- **Ruta de Descargas**: Muestra la ruta donde se guardan las descargas. Ejemplo: `D:\Descargas`.
+- **Explorar**: Botón para abrir el explorador de archivos en la ubicación de descargas.
+
+## Modo Oscuro
+
+- **Activar Modo Oscuro**: Opción para activar el modo oscuro en la interfaz de usuario.
+
+## Modo de Desarrollo
+
+- **Modo de desarrollo**: Activa el modo de desarrollo para acceder a opciones avanzadas y herramientas de depuración.
+- **Evitar la comprobación de lista negra de AMS**: Opción para desactivar la comprobación de la lista negra del sistema de administración de materiales (AMS).
