@@ -41,3 +41,8 @@ Orca Slicer incluye una prueba de patrón de calibración de avance de presión 
 
 El plugin de red bambu está basado en librerías no libres de Bambulab. Es opcional para Orca Slicer y proporciona funcionalidades extendidas para los usuarios de impresoras Bambulab.
 
+# Acerca de mí
+
+Mi nombre es Carlos Caruncho, soy un programador amateur y entusiasta de la impresión 3D. Empecé hará unos dos años con esto por casualidad al volver al hobby de las miniaturas. Pensé, ¿porqué no imprimirme yo mismo la escenografía e incluso miniaturas?
+He traducido por completo Orcaslicer al castellano, para que llegara a más gente que no sabe inglés, porque me pareció un proyecto más versátil que otros laminadores como Prusaslicer o Bambústudio, desarrollados por empresas privadas.
+Mi siguiente paso es confeccionar si mi tiempo me lo permite esta guía de uso y configuraciones del programa.
