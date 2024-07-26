@@ -11,6 +11,9 @@ En la ventana de preferencias de OrcaSlicer, se pueden observar varias configura
 - **Página por**: Selecciona la página de inicio que se muestra al abrir OrcaSlicer. Página de Inicio o preparar impresión
 - **Estilo de cámara**: Configura el estilo de la cámara para visualizar los modelos 3D. Ejemplo: Normal o para paneles táctiles.
 
+   ![image](https://github.com/user-attachments/assets/22b3a36b-3d93-4bb6-8b8c-233079b01e9d)
+
+
 Opciones adicionales:
 - **Permitir sólo una instancia de OrcaSlicer**: Restringe a una sola instancia de OrcaSlicer abierta al mismo tiempo.
 - **Hacer zoom en la posición del ratón**: Permite hacer zoom centrado en la posición del cursor del ratón.
@@ -28,6 +31,8 @@ Opciones adicionales:
 - **Actualizar perfiles integrados automáticamente**: Actualiza automáticamente los perfiles predefinidos.
 - **Recordar la configuración de la impresora**: Mantiene la configuración de la impresora seleccionada en la máquina local.
 
+    ![image](https://github.com/user-attachments/assets/305fc51e-8f80-479e-b47b-27b680b04b14)
+
 Botón adicional:
 - **Vaciar**: Limpia la selección de perfiles no guardados en la nube.
 
@@ -37,6 +42,9 @@ Botón adicional:
 - **Modo invisible**: Activa el modo invisible para que Bambú no detecte que estamos conectados desde OrcaSlicer a su red.
 - **Activar el plugin de red**: Habilita el plugin de red para la conectividad de la impresora.
 
+   ![image](https://github.com/user-attachments/assets/4fda9a24-5fbd-458f-92f0-6dc3251d85a2)
+
+
 ## Asociar archivos a OrcaSlicer
 
 Con estos ajustes podremos cargar este tipo de archivos desde páginas de modelos 3D en los navegadores.
@@ -45,6 +53,8 @@ Con estos ajustes podremos cargar este tipo de archivos desde páginas de modelo
 - **Asociar archivos .stl a OrcaSlicer**: Asocia archivos con extensión .stl a OrcaSlicer.
 - **Asociar archivos .step/.stp a OrcaSlicer**: Asocia archivos con extensión .step/.stp a OrcaSlicer.
 
+   ![image](https://github.com/user-attachments/assets/6b305dc8-ccfc-4930-a6f0-7d3e000bafe6)
+
 ## Proyecto
 
 - **Proyectos recientes máximos**: Configura el número máximo de proyectos recientes que se mostrarán. Ejemplo: 18.
@@ -52,16 +62,25 @@ Con estos ajustes podremos cargar este tipo de archivos desde páginas de modelo
 - **No avisar cuando cargue archivos 3MF con G-Codes modificados**: Opción para desactivar las advertencias al cargar archivos 3MF que contienen G-Code modificado.
 - **Copia de seguridad automática**: Activa la copia de seguridad automática de los proyectos. Se puede configurar la frecuencia en segundos. Ejemplo: cada 10 segundos.
 
+    ![image](https://github.com/user-attachments/assets/a9d552bf-572a-458a-a0e3-97ffe4421d64)
+
 ## Descargas
 
 - **Ruta de Descargas**: Muestra la ruta donde se guardan las descargas. Ejemplo: `D:\Descargas`.
 - **Explorar**: Botón para abrir el explorador de archivos en la ubicación de descargas.
 
+    ![image](https://github.com/user-attachments/assets/2da8cf4f-4855-4a15-b056-19a89b7e58f5)
+
 ## Modo Oscuro
 
 - **Activar Modo Oscuro**: Opción para activar el modo oscuro en la interfaz de usuario.
+
+    ![image](https://github.com/user-attachments/assets/92970996-da9f-4437-8287-313d493f6c86)
 
 ## Modo de Desarrollo
 
 - **Modo de desarrollo**: Activa el modo de desarrollo para acceder a opciones avanzadas y herramientas de depuración.
 - **Evitar la comprobación de lista negra de AMS**: Opción para desactivar la comprobación de la lista negra del sistema de administración de materiales (AMS).
+
+    ![image](https://github.com/user-attachments/assets/654a8dc2-b94f-41a1-9419-816d97051730)
+
